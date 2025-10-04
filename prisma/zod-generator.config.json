@@ -1,0 +1,20 @@
+{
+  "pureModels": true,
+  "pureModelsIncludeRelations": false,
+  "pureModelsExcludeCircularRelations": false,
+  "naming": {
+    "pureModel": {
+      "typeSuffix": "",
+      "exportNamePattern": "z{Model}"
+    },
+    "enum": {
+      "exportNamePattern": "z{Enum}Enum"
+    }
+  },
+  "emit": {
+    "pureModels": true,
+    "objects": false,
+    "crud": false,
+    "variants": false
+  }
+}
